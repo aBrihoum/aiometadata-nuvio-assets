@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 999.5 524"  role="img" aria-label="AMC+ logo">
+  <defs>
+    <linearGradient id="amc-gradient" gradientUnits="userSpaceOnUse" x1="0" y1="524" x2="915" y2="0">
+      <stop offset="0%" stop-color="#3b6a73" />
+      <stop offset="28%" stop-color="#18989d" />
+      <stop offset="56%" stop-color="#00edd9" />
+      <stop offset="80%" stop-color="#4df6e2" />
+      <stop offset="100%" stop-color="#a2fce9" />
+    </linearGradient>
+  </defs>
+
+  
+  <path fill="url(#amc-gradient)" d="M 0 0 H 915 V 100 H 892 V 23 H 23 V 501 H 892 V 424 H 915 V 524 H 0 Z" />
+
+  
+  <path fill="url(#amc-gradient)" fill-rule="evenodd" d="M 122 215
+       C 132 172 164 147 212 147
+       C 268 147 304 176 304 232
+       V 372 H 280 V 344
+       C 258 366 228 377 190 377
+       C 144 377 116 350 116 312
+       C 116 266 154 244 225 244
+       H 280 V 232
+       C 280 190 254 171 212 171
+       C 176 171 154 190 146 215 Z
+       M 280 268 H 225
+       C 168 268 140 284 140 312
+       C 140 338 160 353 194 353
+       C 232 353 262 336 280 314 Z" />
+
+  
+  <path fill="url(#amc-gradient)" d="M 336 372 V 152 H 366 L 451 340 L 536 152 H 566 V 372 H 542 V 197 L 463 372 H 439 L 360 197 V 372 Z" />
+
+  
+  <path fill="url(#amc-gradient)" d="M 788 206 A 106 115 0 1 0 788 318 H 760 A 82 91 0 1 1 760 206 Z" />
+
+  
+  <path fill="#f0f0f0" d="M 892.5 166 H 914.5 V 251 H 999.5 V 273 H 914.5 V 358 H 892.5 V 273 H 807.5 V 251 H 892.5 Z" />
+</svg>
